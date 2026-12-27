@@ -1,6 +1,6 @@
 # Hi, I'm Damjan
 
-I build AI-first. I decide what's worth making, direct AI agents to build it, and make sure the result works.
+AI-first builder. I decide what's worth making, AI agents build it, and I make sure it works.
 
 🤖 **What I work on**
 - **Agents in real browsers:** they only act on sites I allow
